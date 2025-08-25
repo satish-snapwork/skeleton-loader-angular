@@ -1,0 +1,14 @@
+<div class="profile-page">
+  <div *ngIf="loading">
+    <ngx-skeleton-loader appearance="circle" [theme]="{width: '100px', height: '100px', 'margin-bottom': '1rem'}"></ngx-skeleton-loader>
+    <ngx-skeleton-loader count="1" [theme]="{height: '24px', width: '60%', 'margin-bottom': '0.7rem', 'border-radius': '6px'}"></ngx-skeleton-loader>
+    <ngx-skeleton-loader count="2" [theme]="{height: '14px', width: '90%', 'margin-bottom': '0.5rem', 'border-radius': '4px'}"></ngx-skeleton-loader>
+    <ngx-skeleton-loader count="1" [theme]="{height: '36px', width: '40%', 'border-radius': '18px'}"></ngx-skeleton-loader>
+  </div>
+  <div *ngIf="!loading" class="profile-card">
+    <img class="avatar" src="https://randomuser.me/api/portraits/men/32.jpg" alt="Profile" />
+    <h2>Satish Birhade</h2>
+    <p class="bio">Frontend Developer passionate about Angular and UI/UX design. Loves building beautiful, responsive web apps.</p>
+    <button>Edit Profile</button>
+  </div>
+</div>

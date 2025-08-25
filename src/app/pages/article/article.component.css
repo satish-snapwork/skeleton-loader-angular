@@ -1,0 +1,39 @@
+.article-page {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+.article-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(25, 118, 210, 0.08);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.article-card h2 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+.article-card .meta {
+  color: #888;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+.article-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  object-fit: cover;
+  max-height: 220px;
+}
+.article-card .content {
+  font-size: 1.1rem;
+  color: #333;
+}
+@media (max-width: 600px) {
+  .article-card {
+    padding: 1rem;
+  }
+}

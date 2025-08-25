@@ -1,0 +1,14 @@
+<div class="article-page">
+  <div *ngIf="loading">
+    <ngx-skeleton-loader appearance="circle" [theme]="{width: '100%', height: '200px', 'border-radius': '12px', 'margin-bottom': '1rem'}"></ngx-skeleton-loader>
+    <ngx-skeleton-loader count="1" [theme]="{height: '32px', width: '70%', 'margin-bottom': '0.5rem', 'border-radius': '6px'}"></ngx-skeleton-loader>
+    <ngx-skeleton-loader count="1" [theme]="{height: '18px', width: '40%', 'margin-bottom': '1rem', 'border-radius': '4px'}"></ngx-skeleton-loader>
+    <ngx-skeleton-loader count="3" [theme]="{height: '14px', width: '100%', 'margin-bottom': '0.5rem', 'border-radius': '4px'}"></ngx-skeleton-loader>
+  </div>
+  <div *ngIf="!loading" class="article-card">
+    <h2>How to Use Skeleton Loaders in Angular</h2>
+    <p class="meta">By John Doe | 12 June 2024</p>
+    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Article" />
+    <p class="content">Skeleton loaders are a great way to improve perceived performance. In this article, you'll learn how to use ngx-skeleton-loader in your Angular apps for a stunning user experience.</p>
+  </div>
+</div>
